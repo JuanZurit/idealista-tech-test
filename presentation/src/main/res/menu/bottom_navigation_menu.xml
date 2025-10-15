@@ -13,4 +13,10 @@
         android:title="Favoritos"
         android:icon="@drawable/ic_favorite_selector" />
 
+    <item
+        android:id="@+id/nav_horse"
+        android:enabled="true"
+        android:title="Caballo"
+        android:icon="@drawable/ic_horse_selector" />
+
 </menu>
